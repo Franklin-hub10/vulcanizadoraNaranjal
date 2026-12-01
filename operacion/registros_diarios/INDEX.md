@@ -51,9 +51,9 @@ Este registro no sustituye las órdenes de trabajo por cliente ni el registro de
 | 2026-10-24 | Joel | [2026-10-24-JOEL.md](./2026-10-24-JOEL.md) | $84.50 | Sí, total (confirmado 2026-10-27) |
 | 2026-10-26 | Joel | [2026-10-26-JOEL.md](./2026-10-26-JOEL.md) | $119.25 | Sí, total (confirmado 2026-10-28) |
 | 2026-10-28 | Joel | [2026-10-28-JOEL.md](./2026-10-28-JOEL.md) | $98.45 | Sí, total (confirmado 2026-10-28) |
-| 2026-12-01 | Joel | [2026-12-01-JOEL.md](./2026-12-01-JOEL.md) | $11.00 | Pendiente de confirmación |
+| 2026-12-01 | Joel | [2026-12-01-JOEL.md](./2026-12-01-JOEL.md) | $12.00 | Pendiente de confirmación |
 
-**Total histórico registrado de Joel (trabajos realizados, incluidos pendientes):** $2,472.35
+**Total histórico registrado de Joel (trabajos realizados, incluidos pendientes):** $2,473.35
 
 ## Nota de corte contable de octubre de 2026
 
