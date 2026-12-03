@@ -30,6 +30,7 @@ Indexar cobros confirmados de trabajos, proformas o ingresos adicionales, sin du
 | [CB-20261024-001](./CB-20261024-001.md) | 2026-10-24 | Joel | [2026-10-24-JOEL.md](../registros_diarios/2026-10-24-JOEL.md) | $84.50 | cobrado (cierre confirmado 27/10) |
 | [CB-20261026-001](./CB-20261026-001.md) | 2026-10-26 | Joel | [2026-10-26-JOEL.md](../registros_diarios/2026-10-26-JOEL.md) | $119.25 | cobrado (cierre confirmado 28/10) |
 | [CB-20261028-001](./CB-20261028-001.md) | 2026-10-28 | Joel | [2026-10-28-JOEL.md](../registros_diarios/2026-10-28-JOEL.md) | $98.45 | cobrado (cierre confirmado 28/10) |
+| [CB-20261201-001](./CB-20261201-001.md) | 2026-12-01 | Joel | [2026-12-01-JOEL.md](../registros_diarios/2026-12-01-JOEL.md) | $18.00 | cobrado (confirmado 02/12) |
 
 Los cierres históricos anteriores del índice de registros diarios no se migran automáticamente a este índice.
 
